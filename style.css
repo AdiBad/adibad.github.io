@@ -2,7 +2,7 @@
 @font-face { font-family: Atkinson; font-weight: 200 800; font-display: swap; src: url(assets/fonts/atkinson-latin-wght.woff2) format("woff2"); }
 
 :root {
-  --cover: #1d6a64;   /* notebook cover, behind the pages */
+  --cover: #dcf1e7;   /* same green as the CV, behind the pages */
   --paper: #fdfdff;
   --rule: #d9e0f5;    /* horizontal lines */
   --margin: #ee8fa6;  /* red margin line */
@@ -33,7 +33,7 @@ main { grid-column: 1; grid-row: 1; }
 
 /* Pages */
 .note {
-  position: relative; margin-bottom: 14px; padding: 0 48px calc(var(--line) * 2) 0; border-radius: 4px 10px 10px 4px; scroll-margin-top: 12px;
+  position: relative; box-shadow: 0 1px 6px #215e4340; margin-bottom: 14px; padding: 0 48px calc(var(--line) * 2) 0; border-radius: 4px 10px 10px 4px; scroll-margin-top: 12px;
   background:
     radial-gradient(circle at 26px 45px, var(--cover) 9px, transparent 10px) 0 0 / 52px 90px repeat-y,
     linear-gradient(90deg, transparent var(--gutter), var(--margin) var(--gutter) calc(var(--gutter) + 1.5px), transparent calc(var(--gutter) + 1.5px)),
