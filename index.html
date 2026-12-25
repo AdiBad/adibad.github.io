@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes by Adi | Aditya Badola, bioinformatician</title>
+  <meta name="description" content="Aditya Badola is a senior bioinformatician in Belgium working on metagenomics, image-based DNA classification and reproducible pipelines.">
+  <meta property="og:title" content="Notes by Adi">
+  <meta property="og:description" content="The notebook of Aditya Badola, bioinformatician.">
+  <meta property="og:image" content="https://adibad.github.io/assets/adi.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📓</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<div class="notebook">
+
+<nav class="tabs" aria-label="Notes">
+  <a href="#hello" style="--tab:#8ccbf2">Hello</a>
+  <a href="#news" style="--tab:#ff9a86">News</a>
+  <a href="#what" style="--tab:#8fddb4">What I do</a>
+  <a href="#work" style="--tab:#f7a8c8">Work</a>
+  <a href="#projects" style="--tab:#c3b3f7">Projects</a>
+  <a href="#toolbox" style="--tab:#8fdfe0">Toolbox</a>
+  <a href="#contact" style="--tab:#8ccbf2">Say hi</a>
+</nav>
+
+<main>
+
+  <section class="note" id="hello" style="--tab:#8ccbf2">
+    <header><span></span><span class="page" id="today"></span></header>
+    <div class="body">
+      <p class="aside">CS graduate, still living the IT life. The IT is just full of bacteria now.</p>
+      <div>
+        <h1>Notes by Adi</h1>
+      </div>
+      <div class="hello">
+        <div>
+          <p class="gap">Hi, I’m Aditya Badola, a senior bioinformatician in Belgium. I write software that works out which microbes are in a sample by looking at pictures of their DNA.</p>
+          <p class="gap">I have over six years of experience in metagenomics, sequencing data and the pipelines that hold it all together. This notebook is where I keep my work, projects and writing.</p>
+          <ul class="links">
+            <li><a href="assets/Aditya_Badola_CV.pdf">Read my CV</a></li>
+            <li><a href="https://github.com/AdiBad">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/aditya-badola/">LinkedIn</a></li>
+            <li><a href="mailto:badola.adi@gmail.com">Email</a></li>
+          </ul>
+        </div>
+        <div class="photo"><img src="assets/adi.jpg" width="720" height="720" alt="Aditya smiling, wearing glasses and a grey shirt"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS: copy one <li>, paste it at the top, edit. Delete the oldest when the list gets long. -->
+  <section class="note" id="news" style="--tab:#ff9a86">
+    <header><h2>News</h2><span class="page">Page 2</span></header>
+    <div class="body">
+      <p class="aside">This used to be a scrolling marquee. I’ve matured.</p>
+      <ul class="news">
+        <!-- Coming soon: metagenomics project. Remove the comment marks when it is ready.
+        <li><time datetime="2027-01">Jan 2027</time><div><h3><a href="LINK">Project title</a></h3><p>One line about it.</p></div></li>
+        -->
+        <li><time datetime="2026-12">Dec 2026</time><div><h3><a href="https://adibad.medium.com/how-to-think-like-a-metagenomic-bioinformatician-1c2dca195ccc">How to think like a metagenomic-bioinformatician?</a></h3><p>Decide what you want to know before picking a tool. Then Kraken, Bracken, Sylph and Sourmash, compared.</p></div></li>
+        <!-- To show a date here, replace the word LinkedIn with e.g. "Nov 2026" -->
+        <li><span>LinkedIn</span><div><h3><a href="https://www.linkedin.com/pulse/whats-your-entero-type-aditya-badola-urnde/">What’s your entero-type?</a></h3><p>Like a blood type, but for your gut bacteria.</p></div></li>
+        <li><time datetime="2026-04">Apr 2026</time><div><h3><a href="https://adibad.medium.com/is-microbial-culturomics-better-than-metagenomics-3b47d5ba9e2c">Is microbial culturomics better than metagenomics?</a></h3><p>Short answer: it depends. The article is the long answer.</p></div></li>
+        <li><time datetime="2025-02">Feb 2025</time><div><h3><a href="https://adibad.medium.com/the-slow-steady-growth-of-gtdb-fca9a91804ae">The slow &amp; steady growth of GTDB!</a></h3><p>Why a tidy taxonomy database deserves an exclamation mark.</p></div></li>
+        <li><time datetime="2024-12">Dec 2024</time><div><h3><a href="https://doi.org/10.1101/2024.12.05.626436">DynaMAP preprint on bioRxiv</a></h3><p>I’m a co-author on this one: profiling microbiomes with optical mapping instead of sequencing.</p></div></li>
+        <li class="with-photo"><time datetime="2020-08">Aug 2020</time><div><h3>Gold medal at SensUs 2020</h3><p>Our KU Leuven team won first place for translation potential with a biosensor for people with epilepsy.</p></div><img src="assets/sensus-2020.jpg" width="720" height="420" alt="Aditya and three teammates in lab coats in a KU Leuven lab"></li>
+      </ul>
+      <p>More on <a href="https://adibad.medium.com/">Medium</a>, where I also explain every type of PCR ever.</p>
+    </div>
+  </section>
+
+  <section class="note" id="what" style="--tab:#8fddb4">
+    <header><h2>What I do all day</h2><span class="page">Page 3</span></header>
+    <div class="body">
+      <p class="aside">Toy data. The real thing has far more dots and far fewer jokes.</p>
+      <p class="gap">Label a DNA molecule with fluorescent dye, stretch it out, take a photo. The spacing of the dots works like a barcode. Find where that barcode fits on a known genome and you know whose DNA it is, no sequencing needed. Go on, try one.</p>
+      <div class="scope">
+        <span>Known genome</span>
+        <svg viewBox="0 0 700 100" role="img" aria-label="A known genome drawn as a line with glowing dots, and a shorter mystery fragment below it">
+          <g id="reference"></g>
+          <g id="fragment"></g>
+        </svg>
+        <span>Mystery fragment</span>
+      </div>
+      <div class="control gap">
+        <label for="slide">Slide the fragment until the dots line up</label>
+        <input type="range" id="slide" min="0" max="500" value="120">
+        <output id="result" for="slide"></output>
+      </div>
+      <p>My job is the software side: finding molecules in the images, classifying them down to strain level, and turning the result into something a biologist can use.</p>
+    </div>
+  </section>
+
+  <section class="note" id="work" style="--tab:#f7a8c8">
+    <header><h2>Work and study</h2><span class="page">Page 4</span></header>
+    <div class="body">
+      <p class="aside">2021 to now<br>Belgium</p>
+      <div class="entry">
+        <h3>Perseus Biomics</h3>
+        <p class="role">Senior Bioinformatician</p>
+        <ul>
+          <li>Developed and automated image segmentation and classification of optically mapped DNA, using Python and machine learning, for strain-level metagenomics.</li>
+          <li>Led functional annotation of large-scale datasets with Nextflow.</li>
+          <li>Built internal packages for quality control, taxonomy profiling, visualization and diversity statistics.</li>
+          <li>Maintained compute and storage on AWS.</li>
+        </ul>
+      </div>
+      <p class="aside">2020<br>Belgium</p>
+      <div class="entry">
+        <h3>Bio-Strand</h3>
+        <p class="role">Bioinformatician</p>
+        <ul><li>Mined NCBI, ENA and organism-specific repositories at scale to build an AWS-hosted database of genomic, proteomic and functional annotation data.</li></ul>
+      </div>
+      <p class="aside">2019 to 2021<br>Belgium</p>
+      <div class="entry">
+        <h3>KU Leuven</h3>
+        <p class="role">MSc Bioinformatics</p>
+        <ul><li>Thesis: a Neo4j graph database for the <i>Pseudomonas aeruginosa</i> pangenome.</li><li>Also signal processing on medical data such as ECG and EEG.</li></ul>
+      </div>
+      <p class="aside">2018<br>India</p>
+      <div class="entry">
+        <h3>CSIR-IGIB</h3>
+        <p class="role">Research Intern</p>
+        <ul><li>Studied copy number variation across populations, with Python, Perl and Bash scripts to parse sequencing output.</li></ul>
+      </div>
+      <p class="aside">2015 to 2019<br>India</p>
+      <div class="entry">
+        <h3>Shiv Nadar University</h3>
+        <p class="role">B.Tech Computer Science &amp; Engineering</p>
+        <ul><li>Undergraduate research on double-stranded RNA viruses hiding in the parasites that cause leishmaniasis and malaria.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="note" id="projects" style="--tab:#c3b3f7">
+    <header><h2>Projects</h2><span class="page">Page 5</span></header>
+    <div class="body">
+      <p class="aside">Python, Dash, Cytoscape</p>
+      <div class="entry">
+        <h3><a href="https://github.com/AdiBad/PACES_webapp">PACES</a></h3>
+        <p>A web app that shows how protein acetylation in <i>Pseudomonas aeruginosa</i> changes when a phage attacks. Filter the proteins, then explore them as an interaction network. Built with three classmates at KU Leuven.</p>
+      </div>
+      <p class="aside">Neo4j</p>
+      <div class="entry">
+        <h3>Pangenome graph database</h3>
+        <p>My MSc thesis. It holds a whole species’ gene pool in one graph, together with functional and species-level metadata. I presented on joining pangenome graphs with metagenomic sequences in Krakow in 2024, and wrote <a href="https://adibad.medium.com/meta-pangenomics-a-brief-intro-and-why-it-matters-4bcf96e257d3">a short intro to meta-pangenomics</a>.</p>
+      </div>
+      <p class="aside">Gold medal!</p>
+      <div class="entry">
+        <h3>SensUs 2020</h3>
+        <p>A student competition run from Eindhoven. We built a biosensor for people with epilepsy; I worked on the microfluidic chip, the marketing and the investment strategy.</p>
+      </div>
+      <p class="aside">Python, Bash, 24 hours</p>
+      <div class="entry">
+        <h3><a href="https://github.com/AdiBad/RSG_Hackathon">RSG Bioinformatics Hackathon</a></h3>
+        <p>Pulling gene functions out of gene clusters in Brussels, 2019, with a team I had just met.</p>
+      </div>
+      <p class="aside">Python, Dash</p>
+      <div class="entry">
+        <h3><a href="https://github.com/AdiBad/dashing_project">Make a dash-ing project</a></h3>
+        <p>Example code for my <a href="https://adibad.medium.com/make-a-dash-ing-project-1-f46f37c5e0d7">tutorial on building web apps with Dash</a>. Yes, I’m proud of the name.</p>
+      </div>
+      <p class="aside">First prize, twice</p>
+      <div class="entry">
+        <h3>Student hackathons</h3>
+        <p>Won the machine learning contest at the Dell Hackathon and the big data analytics contest at HackData 2.0, both at Shiv Nadar University in 2018.</p>
+      </div>
+      <p>The rest lives on <a href="https://github.com/AdiBad?tab=repositories">GitHub</a>.</p>
+    </div>
+  </section>
+
+  <section class="note" id="toolbox" style="--tab:#8fdfe0">
+    <header><h2>Toolbox</h2><span class="page">Page 6</span></header>
+    <div class="body">
+      <p class="aside">Excel is also in here somewhere. We don’t talk about it.</p>
+      <dl class="tools">
+        <dt>Languages</dt><dd>Python, R, Bash, C/C++, MATLAB</dd>
+        <dt>Pipelines</dt><dd>Nextflow, Snakemake, Docker, Git, HPC, AWS</dd>
+        <dt>Databases</dt><dd>MySQL, Neo4j</dd>
+        <dt>Bioinformatics</dt><dd>Metagenomics, taxonomy profiling, RNA-seq, CNV and variant analysis, image-based DNA classification, data mining, annotation, quality control</dd>
+        <dt>Machine learning and statistics</dt><dd>Image segmentation, clustering, dimensionality reduction, diversity metrics, statistical modeling</dd>
+        <dt>Human languages</dt><dd>English, French, Dutch, Hindi</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- NEW NOTE: copy this block, remove the comment marks, and add a matching link in the tabs at the top of this file.
+  <section class="note" id="my-note" style="--tab:#8ccbf2">
+    <header><h2>Title of the note</h2><span class="page">Page 7</span></header>
+    <div class="body">
+      <p class="aside">Handwritten remark in the margin</p>
+      <div class="entry">
+        <h3>Heading</h3>
+        <p>Text.</p>
+      </div>
+    </div>
+  </section>
+  -->
+
+  <section class="note" id="contact" style="--tab:#8ccbf2">
+    <header><h2>Say hi</h2><span class="page">Last page</span></header>
+    <div class="body">
+      <p class="aside">My portfolio remains at your dismissal, enjoy :)</p>
+      <dl class="tools">
+        <dt>Email</dt><dd><a href="mailto:badola.adi@gmail.com">badola.adi@gmail.com</a><br>Send me official stuff directly!</dd>
+        <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/aditya-badola/">aditya-badola</a><br>Business? Job? Collaboration? Contact me here.</dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/AdiBad">AdiBad</a><br>Code, in various states of commenting.</dd>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+</div>
+</body>
+</html>
